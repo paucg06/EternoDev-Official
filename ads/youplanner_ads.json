@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T17:46:48.011Z",
+  "generated_at": "2026-12-13T01:52:00.783Z",
   "total_ads": 10,
   "ads": [
     {
@@ -44,7 +44,7 @@
       "image_url": "https://i.ytimg.com/vi/DFR5UtAuHTw/maxresdefault.jpg",
       "features": [
         "Desarrollo indie en Unity y mecánicas",
-        "262 visualizaciones en YouTube",
+        "263 visualizaciones en YouTube",
         "¡Suscríbete al canal de EternoDev!"
       ]
     },
@@ -83,7 +83,7 @@
       "type": "game",
       "badge": "JUEGO DESTACADO",
       "title": "Oonga Bunga!",
-      "subtitle": "Compite con tus amigos para convertirte en el líder de la tribu. ¡Solo habrá un ganador! ¿Serás tú?",
+      "subtitle": "Compite con tus amigos para convertirte en el líder de la tribu. ¡Solo habrá un ganador! ¿Ser��s tú?",
       "action_text": "Descargar en Itch.io",
       "target_url": "https://eternodev.itch.io/oonga-bunga",
       "image_url": "https://img.itch.zone/aW1nLzI1Mzc4NjQzLnBuZw==/315x250%23c/XJshJJ.png",
