@@ -4,7 +4,7 @@
     "title": "CastleCat RPG",
     "url": "https://eternodev.itch.io/castlecat-rpg",
     "cover_url": "https://img.itch.zone/aW1nLzMyNjMyNTA3LnBuZw==/315x250%23c/0tkdZc.png",
-    "short_text": "¡Naciste gato, pero morir��s como leyenda!",
+    "short_text": "¡Naciste gato, pero morirás como leyenda!",
     "type": "html",
     "p_windows": false,
     "p_linux": false,
@@ -38,7 +38,7 @@
     "p_linux": true,
     "p_osx": true,
     "published": true,
-    "genre": "Action",
+    "genre": "Action / Bullet Hell",
     "p_browser": true
   },
   {
