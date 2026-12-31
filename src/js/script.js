@@ -860,6 +860,12 @@ function filterHomeSearch() {
     card.style.display = (!query || text.includes(query)) ? '' : 'none';
   });
 
+  const homePartyCards = document.querySelectorAll('#partyTrackHome .app-box-card');
+  homePartyCards.forEach(card => {
+    const text = card.textContent.toLowerCase();
+    card.style.display = (!query || text.includes(query)) ? '' : 'none';
+  });
+
   const homeWebCards = document.querySelectorAll('#webTrackHome .app-card-carousel-item');
   homeWebCards.forEach(card => {
     const text = card.textContent.toLowerCase();

@@ -72,7 +72,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   
   <!-- Hojas de Estilo: Principal con titulo reconocible por el navegador y soporte para estilos alternativos -->
-  <link rel="stylesheet" href="src/css/styles.css?v=20261116a" title="EternoDev Oscuro">
+  <link rel="stylesheet" href="src/css/styles.css?v=20261231a" title="EternoDev Oscuro">
 
 </head>
 <body>
@@ -313,6 +313,78 @@
                 </div>
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resumen Home: Juegos Party Web -->
+      <section class="carousel-section" style="padding: 20px 0;">
+        <div class="container">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px;">
+            <h2 style="font-size: 1.95rem; font-weight: 900; color: #FFFFFF; display: flex; align-items: center; gap: 8px;">
+              Juegos Party Web
+            </h2>
+            <button onclick="switchTab('apps')" class="btn-pill btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">
+              Ver todo &rarr;
+            </button>
+          </div>
+
+          <div class="party-cards-grid" id="partyTrackHome">
+            <!-- Party 1: Board Party -->
+            <article class="app-box-card">
+              <div class="app-top-header">
+                <div class="app-header-title-wrap">
+                  <h3 class="app-name-title">Board Party</h3>
+                </div>
+                <button class="btn-bookmark-action" data-bookmark-id="board-party" onclick="event.stopPropagation(); toggleBookmark(event, { id: 'board-party', type: 'app', title: 'Board Party', url: '#', cover_url: 'src/img/apps/preview_board_party.svg', badge: 'Party Web' })" title="Guardar proyecto">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+              <div class="app-preview-media">
+                <img src="src/img/apps/preview_board_party.svg?v=20261231a" alt="Board Party" class="app-preview-img" loading="lazy" decoding="async" />
+              </div>
+              <div class="app-details-dark">
+                <ul class="app-bullets-container">
+                  <li class="app-bullet-point">Tablero y minijuegos multijugador tipo party en el navegador</li>
+                  <li class="app-bullet-point">Conexión directa Peer-to-Peer sin servidores ni registros</li>
+                  <li class="app-bullet-point">100% gratis para jugar con amigos desde móvil o PC</li>
+                </ul>
+                <div class="app-platforms-badge-row">
+                  <div class="itch-platforms-row">
+                    <span class="badge-play-browser" style="background: rgba(253, 211, 29, 0.16); color: #FDD31D; border: 1px solid rgba(253, 211, 29, 0.4);">Party Web &bull; P2P</span>
+                  </div>
+                  <span style="color:#8E8E93;">En Desarrollo</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Party 2: Karaoke Party -->
+            <article class="app-box-card">
+              <div class="app-top-header">
+                <div class="app-header-title-wrap">
+                  <h3 class="app-name-title">Karaoke Party</h3>
+                </div>
+                <button class="btn-bookmark-action" data-bookmark-id="karaoke-party" onclick="event.stopPropagation(); toggleBookmark(event, { id: 'karaoke-party', type: 'app', title: 'Karaoke Party', url: '#', cover_url: 'src/img/apps/preview_karaoke_party.svg', badge: 'Party Web' })" title="Guardar proyecto">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+              <div class="app-preview-media">
+                <img src="src/img/apps/preview_karaoke_party.svg?v=20261231a" alt="Karaoke Party" class="app-preview-img" loading="lazy" decoding="async" />
+              </div>
+              <div class="app-details-dark">
+                <ul class="app-bullets-container">
+                  <li class="app-bullet-point">Karaoke en tiempo real sincronizado para cantar en grupo</li>
+                  <li class="app-bullet-point">Cola de canciones compartida mediante conexión Peer-to-Peer</li>
+                  <li class="app-bullet-point">Gratis y accesible para todos sin descargar nada</li>
+                </ul>
+                <div class="app-platforms-badge-row">
+                  <div class="itch-platforms-row">
+                    <span class="badge-play-browser" style="background: rgba(253, 211, 29, 0.16); color: #FDD31D; border: 1px solid rgba(253, 211, 29, 0.4);">Party Web &bull; P2P</span>
+                  </div>
+                  <span style="color:#8E8E93;">En Desarrollo</span>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -802,8 +874,71 @@
             </p>
           </div>
 
-          <!-- Subcategoría 1: Aplicaciones Web (Carrusel con controles y dots) -->
+          <!-- Subcategoría 0: Juegos Party Web (2 tarjetas anchas P2P) -->
           <div class="app-subcat-header">
+            <h3 class="app-subcat-title">Juegos Party Web</h3>
+          </div>
+
+          <div class="party-cards-grid" id="partyAppsTrack">
+            <!-- Party 1: Board Party -->
+            <article class="app-box-card">
+              <div class="app-top-header">
+                <div class="app-header-title-wrap">
+                  <h3 class="app-name-title">Board Party</h3>
+                </div>
+                <button class="btn-bookmark-action" data-bookmark-id="board-party" onclick="event.stopPropagation(); toggleBookmark(event, { id: 'board-party', type: 'app', title: 'Board Party', url: '#', cover_url: 'src/img/apps/preview_board_party.svg', badge: 'Party Web' })" title="Guardar proyecto">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+              <div class="app-preview-media">
+                <img src="src/img/apps/preview_board_party.svg?v=20261231a" alt="Board Party" class="app-preview-img" loading="lazy" decoding="async" />
+              </div>
+              <div class="app-details-dark">
+                <ul class="app-bullets-container">
+                  <li class="app-bullet-point">Tablero y minijuegos multijugador tipo party en el navegador</li>
+                  <li class="app-bullet-point">Conexión directa Peer-to-Peer sin servidores ni registros</li>
+                  <li class="app-bullet-point">100% gratis para jugar con amigos desde móvil o PC</li>
+                </ul>
+                <div class="app-platforms-badge-row">
+                  <div class="itch-platforms-row">
+                    <span class="badge-play-browser" style="background: rgba(253, 211, 29, 0.16); color: #FDD31D; border: 1px solid rgba(253, 211, 29, 0.4);">Party Web &bull; P2P</span>
+                  </div>
+                  <span style="color:#8E8E93;">En Desarrollo</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Party 2: Karaoke Party -->
+            <article class="app-box-card">
+              <div class="app-top-header">
+                <div class="app-header-title-wrap">
+                  <h3 class="app-name-title">Karaoke Party</h3>
+                </div>
+                <button class="btn-bookmark-action" data-bookmark-id="karaoke-party" onclick="event.stopPropagation(); toggleBookmark(event, { id: 'karaoke-party', type: 'app', title: 'Karaoke Party', url: '#', cover_url: 'src/img/apps/preview_karaoke_party.svg', badge: 'Party Web' })" title="Guardar proyecto">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+              <div class="app-preview-media">
+                <img src="src/img/apps/preview_karaoke_party.svg?v=20261231a" alt="Karaoke Party" class="app-preview-img" loading="lazy" decoding="async" />
+              </div>
+              <div class="app-details-dark">
+                <ul class="app-bullets-container">
+                  <li class="app-bullet-point">Karaoke en tiempo real sincronizado para cantar en grupo</li>
+                  <li class="app-bullet-point">Cola de canciones compartida mediante conexión Peer-to-Peer</li>
+                  <li class="app-bullet-point">Gratis y accesible para todos sin descargar nada</li>
+                </ul>
+                <div class="app-platforms-badge-row">
+                  <div class="itch-platforms-row">
+                    <span class="badge-play-browser" style="background: rgba(253, 211, 29, 0.16); color: #FDD31D; border: 1px solid rgba(253, 211, 29, 0.4);">Party Web &bull; P2P</span>
+                  </div>
+                  <span style="color:#8E8E93;">En Desarrollo</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Subcategoría 1: Aplicaciones Web (Carrusel con controles y dots) -->
+          <div class="app-subcat-header" style="margin-top: 50px;">
             <h3 class="app-subcat-title">Aplicaciones Web</h3>
           </div>
 
@@ -1554,6 +1689,6 @@
     </div>
   </div>
 
-  <script src="src/js/script.js?v=20261116a"></script>
+  <script src="src/js/script.js?v=20261231a"></script>
 </body>
 </html>

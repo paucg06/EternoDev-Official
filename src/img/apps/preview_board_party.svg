@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="none">
+  <!-- Fondo plano solido -->
+  <rect width="1280" height="720" fill="#181822"/>
+
+  <!-- Panel principal de sala host -->
+  <rect x="170" y="96" width="940" height="528" rx="22" fill="#222230" stroke="#36364A" stroke-width="3"/>
+
+  <!-- Barra superior de la ventana -->
+  <rect x="170" y="96" width="940" height="54" rx="22" fill="#2A2A3B"/>
+  <rect x="170" y="128" width="940" height="22" fill="#2A2A3B"/>
+  <circle cx="210" cy="123" r="8" fill="#EF4444"/>
+  <circle cx="238" cy="123" r="8" fill="#FDD31D"/>
+  <circle cx="266" cy="123" r="8" fill="#10B981"/>
+  <rect x="490" y="112" width="300" height="22" rx="11" fill="#1A1A26"/>
+
+  <!-- Tablero de casillas estilo Board Party (izquierda) -->
+  <rect x="218" y="186" width="520" height="390" rx="16" fill="#1A1A26" stroke="#323246" stroke-width="2"/>
+
+  <!-- Casillas del recorrido -->
+  <rect x="250" y="218" width="76" height="76" rx="14" fill="#0284C7"/>
+  <rect x="342" y="218" width="76" height="76" rx="14" fill="#323246"/>
+  <rect x="434" y="218" width="76" height="76" rx="14" fill="#FDD31D"/>
+  <rect x="526" y="218" width="76" height="76" rx="14" fill="#323246"/>
+  <rect x="618" y="218" width="76" height="76" rx="14" fill="#10B981"/>
+
+  <rect x="618" y="310" width="76" height="76" rx="14" fill="#323246"/>
+  <rect x="618" y="402" width="76" height="76" rx="14" fill="#EC4899"/>
+
+  <rect x="526" y="402" width="76" height="76" rx="14" fill="#323246"/>
+  <rect x="434" y="402" width="76" height="76" rx="14" fill="#5661EA"/>
+  <rect x="342" y="402" width="76" height="76" rx="14" fill="#323246"/>
+  <rect x="250" y="402" width="76" height="76" rx="14" fill="#F97316"/>
+
+  <rect x="250" y="310" width="76" height="76" rx="14" fill="#323246"/>
+
+  <!-- Centro del tablero: insignia BOARD PARTY -->
+  <rect x="352" y="318" width="242" height="60" rx="12" fill="#252536"/>
+  <text x="473" y="356" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">BOARD PARTY</text>
+
+  <!-- Fichas de jugadores sobre el tablero -->
+  <circle cx="288" cy="256" r="18" fill="#FFFFFF" stroke="#181822" stroke-width="4"/>
+  <circle cx="472" cy="256" r="18" fill="#181822" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="656" cy="440" r="18" fill="#FDD31D" stroke="#181822" stroke-width="4"/>
+
+  <!-- Barra de estado inferior del tablero -->
+  <rect x="250" y="502" width="444" height="48" rx="10" fill="#252536"/>
+  <circle cx="280" cy="526" r="8" fill="#10B981"/>
+  <text x="302" y="532" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="700" fill="#D4D4D8">SALA P2P ACTIVA  |  MINIJUEGOS EN VIVO</text>
+
+  <!-- Panel lateral derecho: Jugadores conectados y codigo QR -->
+  <rect x="768" y="186" width="294" height="390" rx="16" fill="#1A1A26" stroke="#323246" stroke-width="2"/>
+
+  <!-- Bloque QR simplificado -->
+  <rect x="850" y="212" width="130" height="130" rx="12" fill="#FFFFFF"/>
+  <rect x="864" y="226" width="32" height="32" rx="4" fill="#181822"/>
+  <rect x="872" y="234" width="16" height="16" rx="2" fill="#FFFFFF"/>
+  <rect x="934" y="226" width="32" height="32" rx="4" fill="#181822"/>
+  <rect x="942" y="234" width="16" height="16" rx="2" fill="#FFFFFF"/>
+  <rect x="864" y="296" width="32" height="32" rx="4" fill="#181822"/>
+  <rect x="872" y="304" width="16" height="16" rx="2" fill="#FFFFFF"/>
+  <rect x="908" y="268" width="16" height="16" fill="#181822"/>
+  <rect x="932" y="274" width="16" height="16" fill="#181822"/>
+  <rect x="910" y="298" width="20" height="20" fill="#181822"/>
+  <rect x="942" y="306" width="22" height="22" fill="#181822"/>
+
+  <text x="915" y="372" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="800" fill="#FDD31D" text-anchor="middle" letter-spacing="1.5">UNIRSE DESDE MOVIL</text>
+
+  <!-- Lista de jugadores -->
+  <rect x="794" y="396" width="242" height="44" rx="10" fill="#252536"/>
+  <circle cx="820" cy="418" r="12" fill="#0284C7"/>
+  <rect x="846" y="411" width="120" height="14" rx="7" fill="#D4D4D8"/>
+
+  <rect x="794" y="452" width="242" height="44" rx="10" fill="#252536"/>
+  <circle cx="820" cy="474" r="12" fill="#EC4899"/>
+  <rect x="846" y="467" width="104" height="14" rx="7" fill="#D4D4D8"/>
+
+  <rect x="794" y="508" width="242" height="44" rx="10" fill="#252536"/>
+  <circle cx="820" cy="530" r="12" fill="#10B981"/>
+  <rect x="846" y="523" width="136" height="14" rx="7" fill="#D4D4D8"/>
+</svg>
