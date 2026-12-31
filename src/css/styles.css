@@ -1140,6 +1140,26 @@
       line-height: 1;
     }
 
+    /* Colores de viñetas por categoría: Aplicaciones Web (Azul), Salas Online (Naranja), Software Escritorio (Verde) */
+    #webTrackHome .app-bullet-point::before,
+    #webAppsTrack .app-bullet-point::before {
+      color: #38BDF8;
+    }
+
+    #partyTrackHome .app-bullet-point::before,
+    #partyAppsTrack .app-bullet-point::before {
+      color: #FB923C;
+    }
+
+    .party-players-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #FB923C;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
     .app-platforms-badge-row {
       margin-top: auto;
       padding-top: 14px;
