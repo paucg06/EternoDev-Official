@@ -5,6 +5,7 @@
 let currentGameIndex = 0;
 let currentVideoIndex = 0;
 let currentWebAppsIndex = 0;
+let currentPartyAppsIndex = 0;
 let currentDesktopAppsIndex = 0;
 
 // Iconos vectoriales personalizados del usuario (Windows, Linux, macOS)
@@ -513,6 +514,7 @@ function switchTab(tabId, updateUrl = true) {
   }
   if (tabId === 'apps') {
     setTimeout(initWebAppsCarousel, 50);
+    setTimeout(initPartyAppsCarousel, 50);
     setTimeout(initDesktopAppsCarousel, 50);
   }
   if (tabId === 'about') {
@@ -695,7 +697,19 @@ function initWebAppsCarousel() {
   });
 }
 
-// 4. Carrusel de Software de Escritorio (tab-apps)
+// 4. Carrusel de Juegos Party Web (tab-apps)
+function initPartyAppsCarousel() {
+  setupGenericCarousel({
+    trackId: 'partyAppsTrack',
+    prevBtnId: 'partyAppsPrev',
+    nextBtnId: 'partyAppsNext',
+    pillsContainerId: 'partyAppsPills',
+    getIndex: () => currentPartyAppsIndex,
+    setIndex: val => { currentPartyAppsIndex = val; }
+  });
+}
+
+// 5. Carrusel de Software de Escritorio (tab-apps)
 function initDesktopAppsCarousel() {
   setupGenericCarousel({
     trackId: 'desktopAppsTrack',
@@ -860,7 +874,7 @@ function filterHomeSearch() {
     card.style.display = (!query || text.includes(query)) ? '' : 'none';
   });
 
-  const homePartyCards = document.querySelectorAll('#partyTrackHome .app-box-card');
+  const homePartyCards = document.querySelectorAll('#partyTrackHome .app-card-carousel-item');
   homePartyCards.forEach(card => {
     const text = card.textContent.toLowerCase();
     card.style.display = (!query || text.includes(query)) ? '' : 'none';
@@ -1079,6 +1093,7 @@ window.addEventListener('resize', () => {
       initGamesCarousel();
       initVideosCarousel();
       initWebAppsCarousel();
+      initPartyAppsCarousel();
       initDesktopAppsCarousel();
       if (window.innerWidth > 1070) {
         const dropdown = document.getElementById('mobileNavDropdown');

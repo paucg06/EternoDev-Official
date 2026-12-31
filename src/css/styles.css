@@ -976,12 +976,6 @@
       margin-top: 40px;
     }
 
-    .party-cards-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
     .app-box-card {
       background: #252532;
       border: 1px solid #363646;
@@ -2117,7 +2111,6 @@
       .hero-title { font-size: 2.2rem; }
       .banner-white-title { font-size: 2rem; }
       .apps-grid-layout { grid-template-columns: 1fr; }
-      .party-cards-grid { grid-template-columns: 1fr; gap: 20px; }
       .comm-social-cards, .comm-features-grid { grid-template-columns: 1fr; gap: 20px; }
       .comm-laptop-wrapper { margin-bottom: -50px; }
       .comm-ecosystem-section { padding-top: 90px; }
